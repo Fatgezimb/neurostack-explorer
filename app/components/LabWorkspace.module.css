@@ -238,6 +238,9 @@
   min-height: 2rem;
   padding: 0.25rem 0.55rem;
   font-size: 0.68rem;
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 .chartCard :global(.button-quiet) + p {
@@ -263,7 +266,7 @@
 }
 
 .splitTimeline li {
-  min-width: 4.5rem;
+  min-width: 5.4rem;
   display: grid;
   align-content: center;
   gap: 0.25rem;
@@ -275,6 +278,12 @@
 .splitTimeline li:nth-child(2) { background: repeating-linear-gradient(45deg, var(--paper-inset) 0 7px, var(--violet-wash) 7px 13px); }
 .splitTimeline li:nth-child(3) { background: repeating-linear-gradient(90deg, var(--paper-inset) 0 6px, var(--amber-wash) 6px 10px); }
 .splitTimeline li:nth-child(4) { background: repeating-linear-gradient(135deg, var(--paper-inset) 0 5px, var(--blue-wash) 5px 11px); }
+
+.splitTimeline strong {
+  font-size: 0.78rem;
+  overflow-wrap: normal;
+  word-break: normal;
+}
 
 .splitTimeline span,
 .splitTimeline small {
