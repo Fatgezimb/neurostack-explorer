@@ -249,6 +249,11 @@
   font-size: 0.72rem;
 }
 
+.chartCard th {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
 .interactionHint {
   margin: 0.45rem 0 0.6rem;
   color: var(--ink-muted);
